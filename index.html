@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS File Demo</title>
+</head>
+<body>
+    <h1>JavaScript File Demo</h1>
+    <script src="script.js"></script>
+
+    <h1 id="title">Welcome</h1>
+    <button onclick="changeText()">Click Me</button>
+    <script>
+        function changeText(){
+            document.getElementById("title").innerText = "Hello from JavaScript!" ;
+        }
+    </script>
+
+    <h2>To-Do List</h2>
+    <input id="task" type="text" placeholder="New Task">
+    <button onclick="addTask()">Add</button>
+    <ul id="list"></ul>
+
+    <script>
+        function addTask() {
+            let task = document.getElementById("task").value;
+            let li = document.createElement("li");
+            li.innerText = task;
+            document.getElementById("list").appendChild(li);
+        }
+    </script>
+
+     </script>
+    <button onclick="changeBackground()">Change Background</button>
+
+    <script>
+        function changeBackground() {
+            document.body.style.backgroundColor = "lightblue";
+        }
+    </script>
+
+    <script>
+    function addTask() {
+        let task = document.getElementById("task").value;
+        if (task.trim() === "") return; 
+
+        let li = document.createElement("li");
+        li.innerText = task + " ";
+
+       
+        let removeBtn = document.createElement("button");
+        removeBtn.innerText = "Remove";
+        removeBtn.onclick = function () {
+            li.remove(); 
+        };
+
+        li.appendChild(removeBtn); 
+        document.getElementById("list").appendChild(li);
+
+        document.getElementById("task").value = "";  
+    }
+    </script>
+
+</body>
+</html>     
+    
