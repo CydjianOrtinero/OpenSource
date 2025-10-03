@@ -1,11 +1,13 @@
 
-console.log("Cydjian Aleca Ortinero");
+console.log("Cydjian Aleca P. Ortinero");
 
 console.log("");//Module 1
 
 let age = 18;
 const name = "Cydjian Ortinero";
-const subject = "IPT"
+
+const subject = "Mommyyyyy kooooo"
+
 let isStudent = true;
 
 console.log("");//Module 2
